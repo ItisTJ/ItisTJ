@@ -39,7 +39,7 @@ I’m an enthusiastic undergraduate developer who loves learning, building, and 
 
 ## 🌐 Connect with Me
 - [LinkedIn](https://www.linkedin.com/in/thilina-jayasingha/)  
-- [Portfolio](https://www.thilinajayasingha.vercel.app)   
+- [Portfolio](https://thilina-jayasingha.vercel.app/)   
 - ✉️ thilinajayasingha2003@gmail.com  
 
 ---
